@@ -1,0 +1,13 @@
+{
+  "name": "ha-beaglecam",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1"
+  },
+  "devDependencies": {
+    "@semantic-release/exec": "^7.1.0",
+    "@semantic-release/npm": "^12.0.1"
+  }
+}
